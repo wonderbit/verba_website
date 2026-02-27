@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "local-machine"
+  ],
+  "enableAllProjectMcpServers": true
+}
